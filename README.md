@@ -15,12 +15,14 @@ amd display available options to choose.
 
 <!-- update some tasks -->
 
+
 1. Terminologies using in this project:
+
 Functions
 Generator
 data type(list)
 control structure
 OOP
-LOOPs
+LOOPS
 Exception Hnadling
 File I/O
