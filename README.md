@@ -10,3 +10,17 @@ amd display available options to choose.
 8. Take input from user to select an option for execution about data.
 9. Use if/elif/else to call function based on user's choice "4 breaks the loop and end the program
 10. use standard boilerplate.
+
+
+
+<!-- update some tasks -->
+
+1. Terminologies using in this project:
+Functions
+Generator
+data type(list)
+control structure
+OOP
+LOOPs
+Exception Hnadling
+File I/O
