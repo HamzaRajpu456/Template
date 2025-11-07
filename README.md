@@ -10,3 +10,13 @@ amd display available options to choose.
 8. Take input from user to select an option for execution about data.
 9. Use if/elif/else to call function based on user's choice "4 breaks the loop and end the program
 10. use standard boilerplate.
+
+<!-- define Terminologies -->
+
+Functions
+Loops
+Generators
+Controle structure
+Exception Handling
+File I/O
+OOP
